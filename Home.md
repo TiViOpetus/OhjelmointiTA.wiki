@@ -75,3 +75,11 @@ Additional tasks:
       Other tasks:
          Run ShareX when Windows starts
 ```
+### Python Visual Studio Codessa
+
+Python vaatii joitakin laajennuksia toimiakseen kunnolla. Jotta käyttöjärjestelmän Python-asennus pysyisi puhtaana luodaan virtuaaliympäristö, johon lisäkirjastot asennetaan:
+
+```powershell
+python -m venv venv
+.\Activate
+```
