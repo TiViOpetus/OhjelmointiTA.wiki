@@ -83,4 +83,4 @@ Python vaatii joitakin laajennuksia toimiakseen kunnolla. Jotta käyttöjärjest
 python -m venv venv
 .\Activate
 ```
-Activate komento löytyy hakemistosta `venv\scripts`. Sen voi hakea Explorer-näkymässä ja avata terminaalin hiiren 2-painikeella.
+`Activate.ps1`-komento löytyy hakemistosta `venv\scripts`. Sen voi hakea Explorer-näkymässä ja avata terminaalin hiiren 2-painikeella.
