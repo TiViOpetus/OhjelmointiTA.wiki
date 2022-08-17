@@ -37,8 +37,9 @@ Visual Studio Code | 1.70.1 | Koodieditori [https://code.visualstudio.com/downlo
 Python | 3.9.13 | Ohjelmointikieli [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/)
 
 
-Visual Studio Code:n asetukset
+### Visual Studio Code:n asetukset
 
+```
 Destination location:
       C:\Users\MikaV\AppData\Local\Programs\Microsoft VS Code
 
@@ -53,9 +54,16 @@ Additional tasks:
          Add "Open with Code" action to Windows Explorer directory context menu
          Register Code as an editor for supported file types
          Add to PATH (requires shell restart)
+```
+Visual Studio Code vaatii lisäksi Git-ohjelmiston asennuksen, jotta versionhallinta toimii oikealla tavalla. Lisäksi on sallittava paikallisten PowerShell-skriptinen suorittaminen ilman sähköistä allekirjoitusta. Tämä tehdään käynnistämällä Windows PowerShell pääkäyttäjän oikeuksin ja antamalla seuraava komento:
 
-ShareX:n asetukset
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
+```
 
+### ShareX:n asetukset
+
+```
 Destination location:
       C:\Program Files\ShareX
 
@@ -66,3 +74,4 @@ Additional tasks:
          Create a send to shortcut
       Other tasks:
          Run ShareX when Windows starts
+```
